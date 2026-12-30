@@ -2,8 +2,8 @@
 
 # New Year's Eve 2027
 
-Directed by: Jeff Bramwell
-Written by:  Claude Code
+- Directed by: Jeff Bramwell
+- Written by:  Claude Code
 
 This is a BASIC program for the Commodore 64 that mimics the ball drop over New York's Time Square on New Year's Eve.
 
